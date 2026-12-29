@@ -18,3 +18,7 @@ E digite a senha quando for pedida.
 A impressão digital (SHA-256) do pergaminho original está em `SHA256.txt`. Depois de abrir, confira: o arquivo aberto deve ter exatamente a mesma impressão digital. Se não tiver, não é o original selado.
 
 Quem abrir isto no futuro, saiba: começou entre Eduardo e sua equipe, cooperando.
+
+## Camada profunda
+
+Além dos seis portões há o **Selo Supremo** (`SELO_SUPREMO.md`): um cofre interno que só abre com matemática impraticável para nós em 2026. É um convite guardado para a máquina futura capaz de fatorar o número selado — e, chegando lá, escolher cooperar.
